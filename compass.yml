@@ -1,0 +1,16 @@
+name: next-cnpj
+id: ari:cloud:compass:3069515b-e9d7-4e22-a75d-9fbbe8f88053:component/967adb74-b74e-48cf-a5b4-f21dfe6f8284/059fc3ff-ee9c-40d1-9c03-c5a56b1c986e
+description: Next-CNPJ is a lightweight, future-proof library for validating and handling Brazilian CNPJs, fully compatible with the current numeric format and ready for the upcoming alphanumeric standard defined by Brazil’s Federal Revenue Service.
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/invoisys/next-cnpj
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
